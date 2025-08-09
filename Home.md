@@ -39,6 +39,33 @@ See [Installation and Setup](./Installation-and-Setup) for all installation opti
 - [License](./License)  
 
 ---
+# 🧩 Examples
+
+This section contains practical examples demonstrating how to use **PromptSuite** in different scenarios.
+
+Each example includes:
+- A short description of what it does
+- The corresponding code file(s)
+
+---
+
+## 📂 Available Examples
+
+| Example | Description | Link |
+|---------|-------------|------|
+| **Basic Usage** | Load prompts from a file and retrieve them for different models | [View](https://github.com/marcmayol/promptSuite/blob/main/examples/basic_usage.py) |
+| **YAML Support** | Use prompts stored in YAML format | [View](https://github.com/marcmayol/promptSuite/blob/main/examples/yaml_example.py) |
+| **Multiple Models** | Define different prompt versions for multiple models | [View](https://github.com/marcmayol/promptSuite/blob/main/examples/multiple_models.py) |
+| **Soft Delete & Restore** | Demonstrates soft delete and recovery from history | [View](https://github.com/marcmayol/promptSuite/blob/main/examples/soft_delete_restore.py) |
+
+---
+
+## 📎 All Examples
+
+You can explore all the examples directly in the repository:  
+🔗 [PromptSuite Examples Folder](https://github.com/marcmayol/promptSuite/tree/main/examples)
+
+---
 
 ## 🤝 Contributing
 
