@@ -39,7 +39,8 @@ See [Installation and Setup](./Installation-and-Setup) for all installation opti
 - [License](./License)  
 
 ---
-# 🧩 Examples
+
+## 🧩 Examples
 
 This section contains practical examples demonstrating how to use **PromptSuite** in different scenarios.
 
