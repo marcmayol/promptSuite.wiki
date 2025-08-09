@@ -18,7 +18,7 @@ This document outlines the planned development roadmap for **PromptSuite**, deta
   Add native support for using models through OpenRouter, enabling greater flexibility in model and provider selection.
 
 ## How You Can Contribute
-PromptSuite is an open project, and its success depends on the community. Your contributions can help turn these milestones — and many more in the future — into reality.  
+PromptSuite is an open project, and its success depends on the community. Your contributions can help turn these milestones and many more in the future into reality.  
 You can get involved by:
 - Submitting pull requests with new features or improvements
 - Reporting bugs or suggesting enhancements through GitHub issues
