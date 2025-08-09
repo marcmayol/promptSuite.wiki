@@ -14,11 +14,16 @@ Ideal for projects that require version control and prompt customization based o
 
 ## ✨ Key Features
 
-- Centralized prompt management  
-- Supports multiple formats: **JSON**, **YAML**, and upcoming **SQL**  
-- Version control per model with `default` as fallback  
-- Compatible with different environments and AI engines  
-- Easy to integrate into existing pipelines  
+✅ Full version control with change history  
+✅ Support for multiple models per prompt  
+✅ Strict template and parameter validation  
+✅ High performance with conditional imports  
+✅ JSON and YAML support with optimized handlers  
+✅ Plugin system for any Python backend  
+✅ Soft delete with recovery from history  
+✅ Optional parameters with runtime validation  
+✅ Automatic file backup
+
 
 ---
 
