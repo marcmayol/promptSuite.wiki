@@ -35,10 +35,6 @@ See [Installation and Setup](./Installation-and-Setup) for all installation opti
 ## 📖 Documentation Index
 
 - [Installation and Setup](./Installation-and-Setup)  
-- [Quick Start Guide](./Quick-Start-Guide)  
-- [API Reference](./API-Reference)  
-- [Supported Formats](./Supported-Formats)  
-- [Contributing](./Contributing)  
 - [Roadmap](./Roadmap)  
 - [License](./License)  
 
